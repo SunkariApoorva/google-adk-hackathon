@@ -133,9 +133,7 @@ export default function PlanTrip() {
 
                 <div className="chat-window" ref={chatRef}>
                     {messages.map((msg, i) => (
-                        <div key={i} className={`chat-msg ${msg.role}`}>
-                            {msg.text}
-                        </div>
+                        <MessageBubble key={i} role={msg.role} text={msg.text} />
                     ))}
 
                     {loading && (
@@ -160,16 +158,17 @@ export default function PlanTrip() {
             </div>
 
             {/* ✅ RIGHT: Collapsible Itinerary */}
-            <div className={`itinerary-wrapper ${isItineraryOpen ? "open" : ""}`}>
+            <div className={`itinerary-wrapper ${isItineraryOpen ? "open" : ""}`} >
 
                 <button
                     className="toggle-btn"
+                    style={{backgroundColor:"white"}}
                     onClick={() => setIsItineraryOpen((prev) => !prev)}
                 >
                     {isItineraryOpen ? "➤" : "◀"}
                 </button>
 
-                <div className="itinerary-section">
+                <div className="itinerary-section" style={{display: isItineraryOpen ? 'block':'none'}}>
                     <h3>📌 Trip Summary</h3>
 
                     {/* ✅ REAL MAGIC: List dynamic keys */}
@@ -187,3 +186,28 @@ export default function PlanTrip() {
         </div>
     );
 }
+
+
+const MessageBubble = ({ role, text }: any) => {
+  const isUser = role === "user";
+
+  return (
+    <div
+      className={`flex w-full my-2 ${
+        isUser ? "justify-end " : "justify-start"
+      }`}
+    >
+      <div
+        className={
+          isUser
+            ? "max-w-xs bg-blue-600 text-white px-4 py-2 rounded-2xl rounded-br-none shadow-sm"
+            : "max-w-md bg-gray-100 text-gray-900 px-4 py-3 rounded-2xl rounded-bl-none shadow-md border border-gray-200"
+        }
+      >
+        <div className="whitespace-pre-wrap text-[15px] leading-relaxed">
+          {text}
+        </div>
+      </div>
+    </div>
+  );
+};
