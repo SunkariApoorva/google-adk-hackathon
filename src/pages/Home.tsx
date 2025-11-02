@@ -1,8 +1,9 @@
-import React from 'react'
+import React, { useState } from 'react'
 
 import './Home.css'
 
 export default function Home() {
+  const [naturalQuery, setNaturalQuery] = useState('')
   return (
     <div className="home-page">
       <section className="hero">
@@ -41,6 +42,24 @@ export default function Home() {
                 <button className="search-btn">SEARCH</button>
               </div>
             </div>
+
+            <div className="search-divider">
+              <span>or</span>
+            </div>
+
+            <div className="natural-search-row">
+              <input
+                type="text"
+                value={naturalQuery}
+                onChange={(e) => setNaturalQuery(e.target.value)}
+                placeholder="Type your flight request (e.g., 'I need a flight from Delhi to Mumbai next Friday for 2 people')"
+                className="natural-search-input"
+              />
+              <div className="search-button-wrap">
+                <button className="search-btn">SEARCH</button>
+              </div>
+            </div>
+            
             <div className="search-sub">Special Fares (Optional): Defence Forces · Students · Senior Citizens · Doctors Nurses</div>
           </div>
         </div>
