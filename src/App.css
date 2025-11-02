@@ -1,0 +1,64 @@
+#root {
+  /* Let the root occupy the full viewport width so header/hero can span edge-to-edge */
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Header styles matching screenshot */
+.site-header{
+  background: white;
+  border-bottom: 1px solid #e6eef6;
+}
+.header-inner{
+  max-width:1180px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  padding:0.6rem 1rem;
+}
+.brand{font-weight:800;color:#0b63a8}
+.header-nav{display:flex;gap:0.75rem;flex:1;justify-content:center}
+.header-nav a{color:#213547;text-decoration:none;font-size:0.95rem;padding:0.35rem 0.5rem}
+.header-right{display:flex;gap:0.75rem;align-items:center}
+.login-btn{background:#0b93ff;color:white;padding:0.45rem 0.8rem;border-radius:20px;border:none}
+.country{font-size:0.9rem;color:#4b5563}

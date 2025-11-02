@@ -1,0 +1,109 @@
+.home-page {
+  color: var(--text-color, #213547);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.hero {
+  background: linear-gradient(90deg,#0ea5e9 0%, #38bdf8 60%);
+  padding: 2.25rem 0 3rem;
+  color: white;
+}
+
+.hero-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.brand-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:1rem;
+}
+.brand {
+  font-weight:700;
+  font-size:1.25rem;
+}
+.top-nav a{
+  color: rgba(255,255,255,0.95);
+  margin-left:1rem;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.search-card{
+  background: white;
+  color: #213547;
+  border-radius:10px;
+  padding:0.5rem;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.08);
+  width:100%;
+}
+.search-row{
+  display:flex;
+  gap:0;
+  align-items:stretch;
+  flex-wrap:nowrap;
+}
+.search-row > label{
+  display:flex;
+  flex-direction:column;
+  font-size:0.75rem;
+  color:#6b7280;
+  flex: 1 1 0%;
+  min-width: 0; /* allow labels to shrink below their content width */
+  padding: 0.75rem 1rem;
+  box-sizing: border-box;
+  border-right: 1px solid #eef2f7;
+  justify-content: center;
+}
+.search-row > label:last-child{border-right: none}
+.search-row input,
+.search-row select{
+  margin-top:6px;
+  padding:0.55rem 0.6rem;
+  border-radius:6px;
+  border:1px solid #e6e9ef;
+  width:100%;
+  box-sizing: border-box;
+}
+.search-row .small{min-width:120px}
+.search-button-wrap{flex:0 0 160px;display:flex;align-items:center;padding:0 0.75rem}
+.search-btn{
+  background:#ff7a18;
+  color:white;
+  padding:0.6rem 1rem;
+  border-radius:8px;
+  border:none;
+  font-weight:700;
+  width:100%;
+  height:48px;
+}
+.search-sub{font-size:0.85rem;color:#f3f4f6;margin-top:0.5rem}
+
+.offers{
+  max-width:1180px;
+  margin:2.25rem auto;
+  padding:0 1rem 3rem;
+  color: #213547;
+}
+.offers h2{font-size:1.6rem;margin-bottom:0.5rem;text-align:left}
+.offers-tabs{display:flex;gap:0.5rem;margin-bottom:1rem}
+.offers-tabs button{background:transparent;border:1px solid #e6e9ef;padding:0.4rem 0.6rem;border-radius:999px}
+.offers-tabs .active{background:#0ea5e9;color:white;border-color:transparent}
+
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:linear-gradient(180deg,#fff 0,#fff 100%);padding:1rem;border-radius:12px;box-shadow:0 6px 18px rgba(12,20,40,0.06);}
+.card h3{margin:0 0 .5rem;font-size:1rem}
+.card p{margin:0;color:#6b7280;font-size:0.9rem}
+.offer-1{background:linear-gradient(90deg,#7dd3fc,#c4f1f9)}
+.offer-2{background:linear-gradient(90deg,#ffedd5,#ffd6a5)}
+.offer-3{background:linear-gradient(90deg,#bbf7d0,#d1fae5)}
+.offer-4{background:linear-gradient(90deg,#e9d5ff,#f3e8ff)}
+
+@media (max-width:700px){
+  .search-row input,.search-row select{min-width:140px}
+  .search-button-wrap{width:100%}
+  .search-btn{width:100%}
+}
