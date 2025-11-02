@@ -33,12 +33,14 @@
   background: #eef6ff;
   align-self: flex-start;
   border: 1px solid #c9e3ff;
+  margin-right: 400px;
 }
 
 .chat-msg.user {
   background: #d1ffe0;
   align-self: flex-end;
   border: 1px solid #9be8b5;
+  margin-left: 400px;
 }
 
 /* Chat Input */

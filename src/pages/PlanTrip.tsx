@@ -133,7 +133,9 @@ export default function PlanTrip() {
 
                 <div className="chat-window" ref={chatRef}>
                     {messages.map((msg, i) => (
-                        <MessageBubble key={i} role={msg.role} text={msg.text} />
+                        <div key={i} className={`chat-msg ${msg.role}`}>
+                            {msg.text}
+                        </div>
                     ))}
 
                     {loading && (
