@@ -10,6 +10,7 @@ import Cabs from './pages/Cabs'
 import Activities from './pages/Activities'
 import Visa from './pages/Visa'
 import NotFound from './pages/NotFound'
+import PlanTrip from './pages/PlanTrip';
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
               <Link to="/activities">Activities</Link>
               <Link to="/visa">Visa</Link>
               <Link to="/more">More</Link>
+              <Link to="/plan-trip" className="ai-feature">Plan my trip</Link>
             </nav>
 
             <div className="header-right">
@@ -53,6 +55,7 @@ function App() {
             <Route path="/activities" element={<Activities />} />
             <Route path="/visa" element={<Visa />} />
             <Route path="/more" element={<NotFound />} />
+            <Route path="/plan-trip" element={<PlanTrip />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
